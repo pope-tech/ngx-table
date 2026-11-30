@@ -93,6 +93,7 @@ export class AppModule { }
 
 ### data-table
 * `title` (`string` | default: `''`) table's name - it's highly recommend it's set for accessibility reasons as this will provide a better experience when interacting with the component, especially through a SR.
+* `rowNoun` (`string` | default: `null`) a label for what to call a single row. This can be useful for labeling icon-only actions, for example: `Update User 1` instead of a more generic `Update Row 1`
 * `showTitle` (`boolean` | default: `true`): if `false`, the title is not shown into the component. Useful when want the header component visible (with its Reload and Coulumn Selector buttons), but not the title.
 * `items` (`JsonObject[]` | default: `[]`) table data to show.
 * `itemCount` (`number` | default: `0`) items's count.
