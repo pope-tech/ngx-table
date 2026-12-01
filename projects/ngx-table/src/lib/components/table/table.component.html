@@ -107,6 +107,12 @@
       </tr>
       </tbody>
     </table>
+    @if (rowNoun) {
+      <span [id]="rowNounId"
+            [textContent]="rowNoun"
+            hidden>
+      </span>
+    }
     <div class="busy" *ngIf="showReloading && reloading">
       <i><i class="fa fa-spin fa-cog fa-2x"></i></i>
     </div>

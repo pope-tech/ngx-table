@@ -80,6 +80,7 @@ export class DataTableComponent implements DataTableParams, OnInit, AfterContent
 
   // One-time optional bindings with default values:
   @Input() title = '';
+  @Input() rowNoun: string | null;
   @Input() showTitle = true;
   @Input() header = true;
   @Input() pagination = true;
@@ -218,6 +219,10 @@ export class DataTableComponent implements DataTableParams, OnInit, AfterContent
 
   get lastPage() {
     return Math.ceil(this.itemCount / this.limit);
+  }
+
+  get rowNounId() {
+    return `${this.id}-row-noun`
   }
 
   // setting multiple observable properties simultaneously
